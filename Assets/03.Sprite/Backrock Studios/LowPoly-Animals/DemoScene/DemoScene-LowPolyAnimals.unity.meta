@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:1640ccf64aed399c4b069cfbc7091a9eedea1168c0e9cb0df3e8550ec0d2cb70
-size 388
+fileFormatVersion: 2
+guid: 72dc1bdf1d875b84b9e524522706dafb
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 258476
+  packageName: Low Poly Animals 3D assets
+  packageVersion: 1.0
+  assetPath: Assets/Backrock Studios/LowPoly-Animals/DemoScene/DemoScene-LowPolyAnimals.unity
+  uploadId: 612032

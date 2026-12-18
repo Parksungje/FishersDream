@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:37b146ab44759cdfe27bb537b7f7ba76ae500aac51448e44bc111a72384e4703
-size 357
+fileFormatVersion: 2
+guid: e4bc6212d5190564c92e2e1f443a750b
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/anvil.prefab
+  uploadId: 617661

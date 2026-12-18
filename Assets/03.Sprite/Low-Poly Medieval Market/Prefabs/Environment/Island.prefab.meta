@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:7a3c2ea6130b5109efce627dab282f84a889f4bda784c69ea5ee62a1d7e765bf
-size 370
+fileFormatVersion: 2
+guid: f373940ce5f864d44aa0b05696fa9211
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/Environment/Island.prefab
+  uploadId: 617661

@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:52989e0adc80cd2aba378508c5bd2cac6f36f4505d09ba8fafa569020c148667
-size 366
+fileFormatVersion: 2
+guid: 5293305630d1f7549ad019ca86b95661
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/meat_with_bone.prefab
+  uploadId: 617661

@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:2084b3339a1284046f424fa2aaa9bf8778b05766cee1ccdc986498496c2a857f
-size 370
+fileFormatVersion: 2
+guid: 733f4be6517664b4f96ee130230f641f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/table_with_bottels.prefab
+  uploadId: 617661

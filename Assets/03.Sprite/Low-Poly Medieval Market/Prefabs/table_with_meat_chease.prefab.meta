@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:7f21010d89ce78dc9732c6e4ad573f0f7726b970218fb3705af66fc8f9210040
-size 374
+fileFormatVersion: 2
+guid: 0c54d0bf7635644479ee2a6d05ee16d2
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/table_with_meat_chease.prefab
+  uploadId: 617661

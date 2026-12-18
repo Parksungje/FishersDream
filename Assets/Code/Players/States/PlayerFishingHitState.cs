@@ -1,3 +1,17 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:e765e6e0eef31570d4061f2a8d1a2bfa5bacce13143d6f8ce1eafa4381fea762
-size 415
+﻿using Code.Entities;
+using Code.Fishing;
+using UnityEngine;
+
+namespace Code.Players.States
+{
+    public class PlayerFishingHitState : PlayerState
+    {
+        public PlayerFishingHitState(Entity entity, int animationHash) : base(entity, animationHash) { }
+
+        public override void Enter()
+        {
+            base.Enter();
+            _player.ChangeState("FISHING_HIT");
+        }
+    }
+}

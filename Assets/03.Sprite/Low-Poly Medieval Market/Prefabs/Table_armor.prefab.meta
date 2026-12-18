@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:c19a5a4bd205dc2dca58d06c7eed5e3c4c68c3d9bce82bbf83db53a567e529c9
-size 363
+fileFormatVersion: 2
+guid: 4def8cc7383f7b14aae6993ffd09ee97
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/Table_armor.prefab
+  uploadId: 617661

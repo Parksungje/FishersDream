@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:2943557c276e1c1f3b6510154c3bdb8b413689c5c2aa9aa84324180a378074d8
-size 386
+fileFormatVersion: 2
+guid: ec69acfba609a0f4a931eb6ac24f3d4f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/Fruits and vegetables/apple_yellow.prefab
+  uploadId: 617661

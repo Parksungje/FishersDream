@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:00ef10da214d03cf3777e96b7b1dbe87272aaae650f27bcb19333ca7ea6f7be2
-size 423
+fileFormatVersion: 2
+guid: 0ec77e506658168428e174ef6ddb4abe
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 219979
+  packageName: FREE Low Poly Human - RPG Character
+  packageVersion: 1.0
+  assetPath: Assets/Blink/Art/Characters/LowPoly/FREE_HumanLowPoly/Materials_Humans/Hair.mat
+  uploadId: 494280

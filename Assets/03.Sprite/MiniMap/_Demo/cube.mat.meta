@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:fc98fd93459139322df45986639108f00bb27f16e38466567302df9d7284b83a
-size 360
+fileFormatVersion: 2
+guid: e75e04fc5ddc846e2aaf0a78925134c7
+timeCreated: 1498226137
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 91675
+  packageName: DragNDrop Minimap(Radar)
+  packageVersion: 1.1
+  assetPath: Assets/MiniMap/_Demo/cube.mat
+  uploadId: 193907

@@ -1,3 +1,21 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:b0db9f95ccb2b28812366a9ccbd41e99b98378efa285240ef2e0e06f437a8ebf
-size 600
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f423edb89a8cc4c4e96afd9f8ec9c232, type: 3}
+  m_Name: Scala
+  m_EditorClassIdentifier: 
+  catchProbability: 0.08727
+  fishName: "\uC2A4\uCE7C\uB77C"
+  fishPrefab: {fileID: 5082097677804754794, guid: 03b6fb38b56b8d846a77ce20b035ddab, type: 3}
+  size: 5
+  weight: 5
+  catchTime: 10
+  slotSize: 2

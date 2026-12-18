@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:5eee8030ca2294b7df1472b7af0ea4fcdafa01584c293cc1c2f994acee777c88
-size 371
+fileFormatVersion: 2
+guid: b69c35c4f3d673e4f85004d0581f9105
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/Environment/tree_01.prefab
+  uploadId: 617661

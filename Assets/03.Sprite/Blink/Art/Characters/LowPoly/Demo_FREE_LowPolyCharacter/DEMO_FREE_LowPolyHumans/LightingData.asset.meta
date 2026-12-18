@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:728ba7f32f4ebdf36082bc3098bf781b8af77f1240f3f00551826324b7c7ab3a
-size 449
+fileFormatVersion: 2
+guid: 88d61e4b5bb195a4da585dd9c8d8ea4d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 219979
+  packageName: FREE Low Poly Human - RPG Character
+  packageVersion: 1.0
+  assetPath: Assets/Blink/Art/Characters/LowPoly/Demo_FREE_LowPolyCharacter/DEMO_FREE_LowPolyHumans/LightingData.asset
+  uploadId: 494280

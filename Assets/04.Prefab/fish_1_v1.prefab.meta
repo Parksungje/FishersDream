@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:63a95e683932a9c71e92ea760f90f38c1bcaf2894072fb46c577dddd51584c38
-size 378
+fileFormatVersion: 2
+guid: 2aeb5c3a158bb9843b72617f4bb17afe
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 258476
+  packageName: Low Poly Animals 3D assets
+  packageVersion: 1.0
+  assetPath: Assets/Backrock Studios/LowPoly-Animals/Prefabs/Fish-1/fish_1_v1.prefab
+  uploadId: 612032

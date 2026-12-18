@@ -1,3 +1,21 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:afe841efee7945b4eb9a367a615cc775bb825792944b402449bc17b0b8f81d2e
-size 603
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f423edb89a8cc4c4e96afd9f8ec9c232, type: 3}
+  m_Name: Purplejaw
+  m_EditorClassIdentifier: 
+  catchProbability: 0.08727
+  fishName: "\uD37C\uD50C\uC870"
+  fishPrefab: {fileID: 919132149155446097, guid: d12e71447f7b73040a0b0fbe2df69453, type: 3}
+  size: 5
+  weight: 5
+  catchTime: 10
+  slotSize: 2

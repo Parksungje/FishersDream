@@ -1,3 +1,42 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:29263cb6f5b458f0356203ce18e1a557a6766940d855d27d590c14b36b421a14
-size 1110
+// PlayerMoveState.cs
+using Code.Entities;
+using UnityEngine;
+
+namespace Code.Players.States
+{
+    public class PlayerMoveState : PlayerState
+    {
+        private float _defaultSpeed;
+
+        public PlayerMoveState(Entity entity, int animationHash) : base(entity, animationHash) { }
+
+        public override void Enter()
+        {
+            base.Enter();
+            _defaultSpeed = Movement._moveSpeed;
+            Movement._moveSpeed = Movement._runSpeed;
+        }
+
+        public override void Update()
+        {
+            base.Update();
+            Vector2 movementKey = _player.PlayerInput.MovementKey;
+            Movement.SetMovementDirection(movementKey);
+
+            if (!_player.PlayerInput.RunPressed)
+            {
+                _player.ChangeState("WALK");
+                return;
+            }
+
+            if (movementKey.magnitude < _inputThreshold)
+                _player.ChangeState("IDLE");
+        }
+
+        public override void Exit()
+        {
+            base.Exit();
+            Movement._moveSpeed = _defaultSpeed;
+        }
+    }
+}

@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:2ec1cf1f938514d4079232cf0db8b34f153adad3548196c52fdc5eb57c4fdae9
-size 375
+fileFormatVersion: 2
+guid: c3f576fec9299524b91ef6107359f09e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/Bakery_market_with_food.prefab
+  uploadId: 617661

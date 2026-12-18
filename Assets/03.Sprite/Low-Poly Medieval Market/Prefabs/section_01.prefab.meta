@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:5d322aaba0e988fd648781fc4f1c4eeae1bd7735f146b760f778454e88f2d691
-size 362
+fileFormatVersion: 2
+guid: 3337e494fa27d754cb3c069a8a7e6bc8
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/section_01.prefab
+  uploadId: 617661

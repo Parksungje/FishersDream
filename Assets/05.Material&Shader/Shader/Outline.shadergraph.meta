@@ -1,3 +1,10 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:0e1223b6714987cfaba3f0efbff7356631cb09deec88545344f54cd45a3d0fec
-size 285
+fileFormatVersion: 2
+guid: 4195a91a3e4831d49bd393cfb5830677
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 625f186215c104763be7675aa2d941aa, type: 3}

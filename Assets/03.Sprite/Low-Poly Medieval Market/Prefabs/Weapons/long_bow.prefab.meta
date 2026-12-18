@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:495f46b9198df07dad7e8b5ec381acd323657369bf2cc07eb46137aea8e7f229
-size 368
+fileFormatVersion: 2
+guid: 72bda203642b55d448714d7c6b19aa75
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/Weapons/long_bow.prefab
+  uploadId: 617661

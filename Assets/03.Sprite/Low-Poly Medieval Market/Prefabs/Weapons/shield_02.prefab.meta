@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:a0bc120373584a3c75349a51cb5e887b22e9071d020953b18c70f589567978c9
-size 369
+fileFormatVersion: 2
+guid: 44e79123abd9236488753ed07fadb5db
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/Weapons/shield_02.prefab
+  uploadId: 617661

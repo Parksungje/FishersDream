@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:a13ec4f411021cb004554bbfe8b8f327615fca8205dd5c2341ad438f69507370
-size 393
+fileFormatVersion: 2
+guid: 73ed32143a8d4cb489b352cdecec4aca
+timeCreated: 1662082456
+licenseType: Store
+DefaultImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 232949
+  packageName: KoreanTyper
+  packageVersion: 1.0.0
+  assetPath: Assets/KoreanTyper/DemoScene/KoreanTyperDemo_SimpleScene.unity
+  uploadId: 526281

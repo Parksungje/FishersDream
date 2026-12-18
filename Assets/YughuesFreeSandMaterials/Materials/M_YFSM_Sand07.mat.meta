@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:d99a80d65670e103de12d5e828d77289f83b24735cabc897895b61914d514d6a
-size 400
+fileFormatVersion: 2
+guid: 07a9a9609108e4b4caf4730f4f6e0761
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 12964
+  packageName: Yughues Free Sand Materials
+  packageVersion: 1.1
+  assetPath: Assets/YughuesFreeSandMaterials/Materials/M_YFSM_Sand07.mat
+  uploadId: 751419

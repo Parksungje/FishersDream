@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:f0ec3a59ce233df5753de83b96fd4479d0ad1b09bfeed4227f4ad422676bf3ab
-size 392
+fileFormatVersion: 2
+guid: 8e153a51647cf7f4cb57852c1a31d47d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Materials/Laterns.mat
+  uploadId: 617661

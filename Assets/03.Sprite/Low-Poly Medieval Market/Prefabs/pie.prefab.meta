@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:b7c2dd87d41374b5bac38d56547e8532d3058a49e47ac3a587e4a974ee7417c0
-size 355
+fileFormatVersion: 2
+guid: b0cef7e2d44ba0d44b0ba7953ccdbcad
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/pie.prefab
+  uploadId: 617661

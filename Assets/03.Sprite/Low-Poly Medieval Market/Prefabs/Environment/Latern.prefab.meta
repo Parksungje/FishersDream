@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:b7163f5d8e1c9844e8082ca394a111b1612b948ebae33e23bb93ecc9f115f11c
-size 370
+fileFormatVersion: 2
+guid: d6cfbca0aa720344e9a0d920d30c1e75
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/Environment/Latern.prefab
+  uploadId: 617661

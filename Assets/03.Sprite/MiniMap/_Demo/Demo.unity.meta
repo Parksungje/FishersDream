@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:6f293ffd913f34489ade6f63c2667a938f72ba7bd12a1f9de41e9b0b476a034f
-size 357
+fileFormatVersion: 2
+guid: 251d3f2020ead4342853dc7802f0de5d
+timeCreated: 1498225799
+licenseType: Store
+DefaultImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 91675
+  packageName: DragNDrop Minimap(Radar)
+  packageVersion: 1.1
+  assetPath: Assets/MiniMap/_Demo/Demo.unity
+  uploadId: 193907

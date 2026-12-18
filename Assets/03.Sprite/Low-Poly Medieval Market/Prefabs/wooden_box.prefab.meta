@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:194d35623a7cb46c7e99abbe7fd95989df3619b3dd4f71060d6816f8ce5d133c
-size 362
+fileFormatVersion: 2
+guid: a35ab8eacfb174a40b2af243118029b2
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/wooden_box.prefab
+  uploadId: 617661

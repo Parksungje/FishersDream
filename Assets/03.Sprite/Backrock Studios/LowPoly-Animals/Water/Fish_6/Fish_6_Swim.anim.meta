@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:3aafa81618e7679234ef52a8a21c9f03345583be97eb181b882feeb1f4fd5224
-size 410
+fileFormatVersion: 2
+guid: b8363eb9e3143c74ba9b262f121a3916
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 258476
+  packageName: Low Poly Animals 3D assets
+  packageVersion: 1.0
+  assetPath: Assets/Backrock Studios/LowPoly-Animals/Water/Fish_6/Fish_6_Swim.anim
+  uploadId: 612032

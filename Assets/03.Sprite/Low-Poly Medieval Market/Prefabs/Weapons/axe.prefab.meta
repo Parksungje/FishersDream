@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:a52838f1fa2b288f1c9775cbfdf75f51175edb62046fee73589c114f641925ca
-size 363
+fileFormatVersion: 2
+guid: 8b8e806db3adde3489409c3768a42f9a
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/Weapons/axe.prefab
+  uploadId: 617661

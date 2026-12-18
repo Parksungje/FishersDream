@@ -1,3 +1,17 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:0b5ed52c1e33535f37378dd4057232195e271ff1d7838daa61a66f20d25698ca
-size 456
+using UnityEngine;
+
+namespace Code.Fishing.Fish
+{
+    [CreateAssetMenu(fileName = "FishData", menuName = "SO/FishData", order = 0)]
+    public class FishDataSO : ScriptableObject
+    {
+        [Range(0f, 1f)]
+        public float catchProbability;
+        public string fishName;
+        public GameObject fishPrefab;
+        public float size;
+        public float weight;
+        public int catchTime;
+        public int slotSize;
+    }
+}

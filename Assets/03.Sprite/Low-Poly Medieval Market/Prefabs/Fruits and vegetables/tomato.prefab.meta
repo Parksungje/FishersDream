@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:9de1adebc7f1faa3156a1d09ddf3fe25e04e8074e90a37e57f52fcb388fdc8bc
-size 380
+fileFormatVersion: 2
+guid: ba0a31dc656c679499efa3bb7dba1d5c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/Fruits and vegetables/tomato.prefab
+  uploadId: 617661

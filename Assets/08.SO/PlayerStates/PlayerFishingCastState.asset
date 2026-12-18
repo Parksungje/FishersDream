@@ -1,3 +1,18 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:b7449a47650bb8a169f144496d7fe869f487bc597895e810d8880d5087681c6b
-size 552
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91a14d24a80d4b9d80c6a3713e423739, type: 3}
+  m_Name: PlayerFishingCastState
+  m_EditorClassIdentifier: 
+  stateName: FISHING_CAST
+  className: Code.Players.States.PlayerFishingCastState
+  animParamName: FISHING_CAST
+  animationHash: -1317646029

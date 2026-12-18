@@ -1,3 +1,26 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:e6a5b94ddaeda2b2dc56f3528b7ba664158ec993e8f2706449aa9d7a67e78fe3
-size 762
+using UnityEngine;
+
+namespace Code.Entities
+{
+    public class EntityAnimator : MonoBehaviour, IEntityComponent
+    {
+        [SerializeField] private Animator animator;
+        
+        private Entity _entity;
+
+        public void Initialize(Entity entity)
+        {
+            _entity = entity;
+        }
+
+        public void SetParam(int hash, float value) => animator.SetFloat(hash, value);
+        public void SetParam(int hash, int value) => animator.SetInteger(hash, value);
+        public void SetParam(int hash, bool value) => animator.SetBool(hash, value);
+        public void SetParam(int hash) => animator.SetTrigger(hash);
+
+        public void OffAnimator()
+        {
+            animator.enabled = false;
+        }
+    }
+}

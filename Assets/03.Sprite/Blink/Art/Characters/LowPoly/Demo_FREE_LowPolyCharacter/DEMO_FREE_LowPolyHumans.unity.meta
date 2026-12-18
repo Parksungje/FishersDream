@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:02db2033e4f5d06ea984624d63c83600746bb7fb376cea34386943a023ebe137
-size 409
+fileFormatVersion: 2
+guid: e87512b69b78be84c91c6df3977d8383
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 219979
+  packageName: FREE Low Poly Human - RPG Character
+  packageVersion: 1.0
+  assetPath: Assets/Blink/Art/Characters/LowPoly/Demo_FREE_LowPolyCharacter/DEMO_FREE_LowPolyHumans.unity
+  uploadId: 494280

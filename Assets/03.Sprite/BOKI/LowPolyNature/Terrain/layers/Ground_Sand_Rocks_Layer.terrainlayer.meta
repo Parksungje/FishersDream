@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:e8b6d1545ca10ec10a2221695b5ab75b9175224c10598e2ed54512d77f1f27c4
-size 426
+fileFormatVersion: 2
+guid: 5eae4d233cda20f49b724fa4577913ea
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 8574412962073106934
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 206385
+  packageName: BOKI - Low Poly Nature
+  packageVersion: 1.0
+  assetPath: Assets/BOKI/LowPolyNature/Terrain/layers/Ground_Sand_Rocks_Layer.terrainlayer
+  uploadId: 461542

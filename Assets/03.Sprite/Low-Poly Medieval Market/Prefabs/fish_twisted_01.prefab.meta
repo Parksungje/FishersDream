@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:5d7766e65dd07526b83a6efb7eb0030e224a08b5d7703c2820cb8d13d343a5e3
-size 367
+fileFormatVersion: 2
+guid: bb4733244fed04042aa0b1ed0b0aea72
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/fish_twisted_01.prefab
+  uploadId: 617661

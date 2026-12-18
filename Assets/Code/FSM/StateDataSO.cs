@@ -1,3 +1,18 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:5d615757da0be09a8f095501ae65ec5664f1ce662964386ae9e058077d6d5822
-size 461
+using UnityEngine;
+
+namespace Code.FSM
+{
+    [CreateAssetMenu(fileName = "StateData", menuName = "SO/StateData", order = 0)]
+    public class StateDataSO : ScriptableObject
+    {
+        public string stateName;
+        public string className;
+        public string animParamName;
+        public int animationHash;
+
+        private void OnValidate()
+        {
+            animationHash = Animator.StringToHash(animParamName);
+        }
+    }
+}

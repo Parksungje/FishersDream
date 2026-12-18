@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:e4e46110f9d33c38afbe77efc2f5c8887eaf4e7c221a090050b479f8c2f0d4d8
-size 361
+fileFormatVersion: 2
+guid: eb60cd9a4b02904449844343b2735c20
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/egg_white.prefab
+  uploadId: 617661

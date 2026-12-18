@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:b3178c2dc21fbf022db8f9000cdf4d3ea47827964036a35bb4c652c35b3fc502
-size 388
+fileFormatVersion: 2
+guid: 1c8950e890f8de640b645d9ccc90ffa4
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 316247
+  packageName: Low Poly Medieval Characters Lite
+  packageVersion: 1.0
+  assetPath: Assets/JC_LP_MedievalCharacters_LITE/Prefabs/SM_MedievalMaleLite_01.prefab
+  uploadId: 746381

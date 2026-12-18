@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:be4e2637d8b3c9ccc19bb21dc60c1b32a22b089958a60e46b36f28704e5130b0
-size 415
+fileFormatVersion: 2
+guid: 2caca7013a876864294f46fc7bcd26b2
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 258476
+  packageName: Low Poly Animals 3D assets
+  packageVersion: 1.0
+  assetPath: Assets/Backrock Studios/LowPoly-Animals/Water/Fish_4/Fish_4_Swim_clip.anim
+  uploadId: 612032

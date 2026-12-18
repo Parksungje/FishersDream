@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:736f43c7e381057254eaac6939fc2ee855cfe4ba94ea3b0aa4278218750adee9
-size 374
+fileFormatVersion: 2
+guid: 67b057dff1beeba43bfbf108efc29593
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/leather_dressing_frame.prefab
+  uploadId: 617661

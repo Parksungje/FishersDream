@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:a52e49cfed7ce2fd04e34424079603d66532f6212d39fe064184567f32d99cfb
-size 363
+fileFormatVersion: 2
+guid: f9ff7942b0a38aa49b165bfbf1372e4e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/wall_swords.prefab
+  uploadId: 617661

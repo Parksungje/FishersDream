@@ -1,3 +1,28 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:1c6aeb32bb8f8c34c930a58e31d711451a66aab22cb3221a10ab5c9bf7332d98
-size 689
+using System;
+using System.Collections;
+using Code.Core;
+using Code.ETC;
+using Code.UI;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.Serialization;
+
+namespace Code.Fishing
+{
+    public class FishingPlace1 : MonoBehaviour
+    {
+       [SerializeField] private UIManager uiManager;
+
+       private void OnTriggerEnter(Collider col)
+        {
+            uiManager.ShowChatUI("낚시터로 이동중...");
+            StartCoroutine(WaitForFade());
+        }
+
+        private IEnumerator WaitForFade()
+        {
+            yield return new WaitForSeconds(1.5f);
+            SceneManager.LoadScene("FishingPlaceScene1");
+        }
+    }
+}

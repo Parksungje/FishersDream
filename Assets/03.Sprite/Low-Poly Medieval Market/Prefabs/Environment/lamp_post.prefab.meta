@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:51688ebf61340113a0a400097b96edb7f982296baeece253c58eed65db49f483
-size 373
+fileFormatVersion: 2
+guid: 3f3fe03e033d43a49ba2cfb47082b18f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/Environment/lamp_post.prefab
+  uploadId: 617661

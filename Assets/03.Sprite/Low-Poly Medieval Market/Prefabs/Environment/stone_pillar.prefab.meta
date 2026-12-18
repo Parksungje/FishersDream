@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:e9593e6b1b938c6e22c8a6a2922a1c39806a5ceee9f8a643eff03c3a57bde5dd
-size 376
+fileFormatVersion: 2
+guid: db8edc7562833af4b9eebea07c69d5d9
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/Environment/stone_pillar.prefab
+  uploadId: 617661

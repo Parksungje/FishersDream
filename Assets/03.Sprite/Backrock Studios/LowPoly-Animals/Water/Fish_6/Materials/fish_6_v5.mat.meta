@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:a2aa706d4f983e6d5284f301a5c3d4fafb152fb097ad1237154edf2da582e2ba
-size 417
+fileFormatVersion: 2
+guid: 3849db8d03eb47441bc3acbd00bbb7e1
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 258476
+  packageName: Low Poly Animals 3D assets
+  packageVersion: 1.0
+  assetPath: Assets/Backrock Studios/LowPoly-Animals/Water/Fish_6/Materials/fish_6_v5.mat
+  uploadId: 612032

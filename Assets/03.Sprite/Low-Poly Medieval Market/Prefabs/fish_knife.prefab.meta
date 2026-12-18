@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:8e5b95fe73761aaf0633d4e8b3b765c54f08a5d8afa7b8161ff5a329247bd884
-size 362
+fileFormatVersion: 2
+guid: 343d04653a7bd604f91f1395a049ba38
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/fish_knife.prefab
+  uploadId: 617661

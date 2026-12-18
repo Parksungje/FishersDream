@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:50792bda6fda60688fb63118c14b8c521e60655deaffda2bd75e1d191bc124dd
-size 346
+fileFormatVersion: 2
+guid: 9fc0d4010bbf28b4594072e72b8655ab
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 252860
+  packageName: Dirty Bucket(low-poly)
+  packageVersion: 1.0
+  assetPath: Assets/Dirty_Bucket/Demo/Worm_Bucket.unity
+  uploadId: 590928

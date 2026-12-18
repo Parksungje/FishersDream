@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:b869422e4105767eb80de5cba1ec72fba32de2f3554534ea32c6377212312979
-size 361
+fileFormatVersion: 2
+guid: 981c5dcf6c91a456cbc51e7930abc921
+timeCreated: 1498226137
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 91675
+  packageName: DragNDrop Minimap(Radar)
+  packageVersion: 1.1
+  assetPath: Assets/MiniMap/_Demo/plane.mat
+  uploadId: 193907

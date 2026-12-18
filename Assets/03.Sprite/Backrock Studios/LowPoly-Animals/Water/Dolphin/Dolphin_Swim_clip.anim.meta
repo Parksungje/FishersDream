@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:8bd843db2a5c7bbdb8291abb402c9d8a6766f046dc869cf2e3cab81c7456d3c9
-size 417
+fileFormatVersion: 2
+guid: 3b5c090b58a3df64c8a27058dde9a3be
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 258476
+  packageName: Low Poly Animals 3D assets
+  packageVersion: 1.0
+  assetPath: Assets/Backrock Studios/LowPoly-Animals/Water/Dolphin/Dolphin_Swim_clip.anim
+  uploadId: 612032

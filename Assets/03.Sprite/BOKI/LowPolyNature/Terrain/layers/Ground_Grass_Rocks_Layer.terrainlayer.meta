@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:057bce42b68efcd16e3c0a0e24f52b45648ad2d9b7e012c7913f45fb76a38948
-size 427
+fileFormatVersion: 2
+guid: 899f26d85c8e0ef478b6b5aeef422372
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 8574412962073106934
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 206385
+  packageName: BOKI - Low Poly Nature
+  packageVersion: 1.0
+  assetPath: Assets/BOKI/LowPolyNature/Terrain/layers/Ground_Grass_Rocks_Layer.terrainlayer
+  uploadId: 461542

@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:ecc6ba91401e750124178c586c83ec6c79af6b525aafacadf9b69cd110149603
-size 366
+fileFormatVersion: 2
+guid: aa5b129a96531904680cf344db456eea
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/wooden_bowl_02.prefab
+  uploadId: 617661

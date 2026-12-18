@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:5417c0446c0c06603a85c3f8fc3cecb6c27bbb0f097ab652efd03e52e576de9c
-size 363
+fileFormatVersion: 2
+guid: 73035f5f353bfaf468424da79dc1b9eb
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/eggs_basket.prefab
+  uploadId: 617661

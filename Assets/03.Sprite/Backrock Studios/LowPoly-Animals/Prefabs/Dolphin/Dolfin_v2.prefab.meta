@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:d6da11aa1088a7226fd5b4c459834b6579fd019434805efdbcc1bac00b08e314
-size 379
+fileFormatVersion: 2
+guid: 7a61db58151403045b5c280ffcde6bba
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 258476
+  packageName: Low Poly Animals 3D assets
+  packageVersion: 1.0
+  assetPath: Assets/Backrock Studios/LowPoly-Animals/Prefabs/Dolphin/Dolfin_v2.prefab
+  uploadId: 612032

@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:c7ec5949737d5be5a8d2ef5df09d3c293c5851b3754cf95f480d6c0edb94e5ce
-size 358
+fileFormatVersion: 2
+guid: 4025e6670ce94a84e8f297fc0095007d
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 252860
+  packageName: Dirty Bucket(low-poly)
+  packageVersion: 1.0
+  assetPath: Assets/Dirty_Bucket/Documentation(Dirty_Bucket).txt
+  uploadId: 590928

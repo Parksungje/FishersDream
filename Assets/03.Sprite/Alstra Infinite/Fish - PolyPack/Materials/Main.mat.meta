@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:68ec020042b8ec01ef101282c125ea4ad5938153dcd7044a27b9829f65129dd4
-size 381
+fileFormatVersion: 2
+guid: 284830dd46ce77c4696ef63853c7cf5e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202232
+  packageName: Fish - PolyPack
+  packageVersion: 1.0
+  assetPath: Assets/Alstra Infinite/Fish - PolyPack/Materials/Main.mat
+  uploadId: 450755

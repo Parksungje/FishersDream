@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:b04c0b5ac50fe5bc876fedd1e0c2a03781fffe6985a9f7caa624d6871549f384
-size 351
+fileFormatVersion: 2
+guid: ab37b1ba3bb793545a9f3f8d296decf8
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 252860
+  packageName: Dirty Bucket(low-poly)
+  packageVersion: 1.0
+  assetPath: Assets/Dirty_Bucket/Prefabs/Bucket count3.prefab
+  uploadId: 590928

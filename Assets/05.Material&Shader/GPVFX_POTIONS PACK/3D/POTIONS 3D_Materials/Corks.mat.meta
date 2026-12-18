@@ -1,3 +1,17 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:e09e572d1b3bb3860baf3f6e1607f4eca07adc5ce0286bf11ad4a02bc47bffbe
-size 429
+fileFormatVersion: 2
+guid: 889555b0db7a64beab5ddb92360b470d
+timeCreated: 1514396447
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 115115
+  packageName: Potions Pack
+  packageVersion: 1.0
+  assetPath: Assets/GPVFX_POTIONS PACK/3D/POTIONS 3D_Materials/Corks.mat
+  uploadId: 238639

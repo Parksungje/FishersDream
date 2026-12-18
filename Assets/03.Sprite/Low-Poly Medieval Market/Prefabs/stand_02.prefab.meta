@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:f3a5825fd5efc0bced70a140d50642f473a4b3ec73a154ef6bdc8a9f8e85f8d4
-size 360
+fileFormatVersion: 2
+guid: 1cfe0aebf2d528e41a25542addfe8364
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/stand_02.prefab
+  uploadId: 617661

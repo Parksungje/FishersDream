@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:80bd5d94f451424f9c81c0569dd00114d1e3f8c1fee71a67f096e92029278b3b
-size 355
+fileFormatVersion: 2
+guid: ceee6e50c0e794d44b60f1f9c6d16a2f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/rag.prefab
+  uploadId: 617661

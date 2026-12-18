@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:b3f36d555f7d30ed369e57f0acecc54a7a9365bbdd25b09f3adb931a93751a73
-size 356
+fileFormatVersion: 2
+guid: bfc401a16d438de498be934d79641f4e
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202232
+  packageName: Fish - PolyPack
+  packageVersion: 1.0
+  assetPath: Assets/Alstra Infinite/Fish - PolyPack/Scene/Showcase.unity
+  uploadId: 450755

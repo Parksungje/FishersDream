@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:dc4d8f9e8dbdb9ade3e6e2e40f414f9ada7c95f18394b9d798f67d449fa600d2
-size 365
+fileFormatVersion: 2
+guid: 0e8c1ff32c7d079418ce1ced4e09100d
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/wicker_bottle.prefab
+  uploadId: 617661

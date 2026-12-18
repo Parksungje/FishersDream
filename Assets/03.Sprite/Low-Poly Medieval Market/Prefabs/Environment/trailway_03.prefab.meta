@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:a7cf276c781f90330c6dd7fc535d154b63bc695fd3a112db8054a0c58a1c0393
-size 375
+fileFormatVersion: 2
+guid: 10348d885afc4924e9daa5d07655d02e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/Environment/trailway_03.prefab
+  uploadId: 617661

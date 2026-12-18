@@ -1,3 +1,20 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:9a43c7e38d0843a01cedf8316bf6804a7d02f7e0340eb1080a10fb7dd76e3a16
-size 474
+﻿// Assets/Code/Fishing/Fish/Fish.cs
+using UnityEngine;
+
+namespace Code.Fishing.Fish
+{
+    public abstract class Fish : MonoBehaviour
+    {
+        protected FishDataSO _fishData;
+
+        public virtual void Initialize(FishDataSO fishData)
+        {
+            _fishData = fishData;
+        }
+
+        public virtual void PrintInfo()
+        {
+            Debug.Log($"물고기 크기: {_fishData.size}, 무게: {_fishData.weight}");
+        }
+    }
+}

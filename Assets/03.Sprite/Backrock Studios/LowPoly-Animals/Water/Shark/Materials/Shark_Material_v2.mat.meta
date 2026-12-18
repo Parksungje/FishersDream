@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:fcdf1e75c54a2b7d6178582bb7d0c21b1e066e5fa6f59ad89b5d8dfe3fe2c010
-size 424
+fileFormatVersion: 2
+guid: 5c9ce1580a05346428021ed3095894a2
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 258476
+  packageName: Low Poly Animals 3D assets
+  packageVersion: 1.0
+  assetPath: Assets/Backrock Studios/LowPoly-Animals/Water/Shark/Materials/Shark_Material_v2.mat
+  uploadId: 612032

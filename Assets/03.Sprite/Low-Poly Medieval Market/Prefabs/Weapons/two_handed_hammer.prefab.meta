@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:e0664cd86d2e91c907cc6adfcbf7eb03dba338cf070e838a5cf8c9e201a90049
-size 377
+fileFormatVersion: 2
+guid: e32d34c22f62e884195484260ddba41c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/Weapons/two_handed_hammer.prefab
+  uploadId: 617661

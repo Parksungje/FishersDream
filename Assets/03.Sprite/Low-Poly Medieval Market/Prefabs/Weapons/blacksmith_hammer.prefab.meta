@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:bde056092081744db12cd8031751705833048ad4952161ec2be0d8a193ef4188
-size 377
+fileFormatVersion: 2
+guid: bceb571a8d099a343a86ddb624f88303
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/Weapons/blacksmith_hammer.prefab
+  uploadId: 617661

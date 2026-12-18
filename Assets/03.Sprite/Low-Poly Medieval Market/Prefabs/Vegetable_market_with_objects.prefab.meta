@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:5fc3fa1698b289cf8c20d896a9fd49a3a0e0827b5747bae1e74f72b99a31464c
-size 381
+fileFormatVersion: 2
+guid: 0708d410ceaf54740ba86aa9668506c3
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/Vegetable_market_with_objects.prefab
+  uploadId: 617661

@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:ef783b24e625a3fb95a5a9582e92a38bcc43c2979cc30890a4bea7d4201e87a0
-size 381
+fileFormatVersion: 2
+guid: 2aea14354031de945a8280e4486ef3af
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/Fruits and vegetables/bananas.prefab
+  uploadId: 617661

@@ -1,3 +1,37 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:6a33795440463b9e3c9041b25f2ea3fddbc9a0dab5b41ee2d77a9d2330489a5a
-size 1253
+using System.Collections.Generic;
+using System.Linq;
+using Code.Effects;
+using UnityEngine;
+
+namespace Code.Entities
+{
+    public class EntityVFX : MonoBehaviour, IEntityComponent
+    {
+        private Dictionary<string, IPlayableVFX> _playableDictionary;
+        private Entity _entity;
+        
+        public void Initialize(Entity entity)
+        {
+            _entity = entity;
+            _playableDictionary = new Dictionary<string, IPlayableVFX>();
+            GetComponentsInChildren<IPlayableVFX>().ToList()
+                .ForEach(playable => _playableDictionary.Add(playable.VFXName, playable));
+        }
+
+        public void PlayVFX(string vfxName, Vector3 position, Quaternion rotation)
+        {
+            IPlayableVFX vfx = _playableDictionary.GetValueOrDefault(vfxName);
+            Debug.Assert(vfx != default(IPlayableVFX), $"{vfxName} is not exist");
+            
+            vfx.PlayVFX(position, rotation);
+        }
+
+        public void StopVFX(string vfxName)
+        {
+            IPlayableVFX vfx = _playableDictionary.GetValueOrDefault(vfxName);
+            Debug.Assert(vfx != default(IPlayableVFX), $"{vfxName} is not exist");
+            
+            vfx.StopVFX();
+        }
+    }
+}

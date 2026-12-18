@@ -1,3 +1,18 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:f7f5323dcffda06082a47ca3a67fc54794bf0bb8935044df7c270b69dd9347a3
-size 432
+fileFormatVersion: 2
+guid: e610c6c5d127a504bb8ad692f3d9bc77
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 252860
+  packageName: Dirty Bucket(low-poly)
+  packageVersion: 1.0
+  assetPath: Assets/Dirty_Bucket/Scripts/worm_anim.cs
+  uploadId: 590928

@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:37bac62fd315ce39e969e2ca4099e33663fae1e9db0088117d163bc0461fed56
-size 371
+fileFormatVersion: 2
+guid: 999f1c6fc24d87c459f66a5e2b19e6fb
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/Weapons/short_sword.prefab
+  uploadId: 617661

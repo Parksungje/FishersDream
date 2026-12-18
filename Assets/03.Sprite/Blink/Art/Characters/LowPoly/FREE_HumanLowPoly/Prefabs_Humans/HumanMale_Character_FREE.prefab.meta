@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:384633a8026fe372a1eb810cb07ffd5d332082dedc6b49bf4f15ba9e0811913f
-size 416
+fileFormatVersion: 2
+guid: 60770bdb4dc667c45bea53db0339dc05
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 219979
+  packageName: FREE Low Poly Human - RPG Character
+  packageVersion: 1.0
+  assetPath: Assets/Blink/Art/Characters/LowPoly/FREE_HumanLowPoly/Prefabs_Humans/HumanMale_Character_FREE.prefab
+  uploadId: 494280

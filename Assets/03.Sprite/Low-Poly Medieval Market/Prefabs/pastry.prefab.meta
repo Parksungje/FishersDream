@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:8ecdf2adfedcd1276585616afe5234ea9827b887307dbc64387abcda8a600ae5
-size 358
+fileFormatVersion: 2
+guid: 837819cd64a76a44aa33dc4d23d05a4a
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/pastry.prefab
+  uploadId: 617661

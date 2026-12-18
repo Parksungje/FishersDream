@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:e33bd720924d006293846fa9b23c6bc981bb8315bd3de8f6f4d44947c7003aa8
-size 368
+fileFormatVersion: 2
+guid: 8d5cf3cf8ffea8644b3a44cd6870c703
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/Weapons/crossbow.prefab
+  uploadId: 617661

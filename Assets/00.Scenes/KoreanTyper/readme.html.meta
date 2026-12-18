@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:961bc4357b89526b7f4d04ef79564043045a59c0131cc1e26bdac30c01a014fd
-size 342
+fileFormatVersion: 2
+guid: 25559c0d3402b4541a5e9fd0b77bb29a
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 232949
+  packageName: KoreanTyper
+  packageVersion: 1.0.0
+  assetPath: Assets/KoreanTyper/readme.html
+  uploadId: 526281

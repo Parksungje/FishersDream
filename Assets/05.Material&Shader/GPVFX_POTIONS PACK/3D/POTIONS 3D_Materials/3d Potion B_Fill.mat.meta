@@ -1,3 +1,17 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:ede7bccdc300aa8a27f1cf658c67ba6e304efd44f3afeff6b7a1b024dd221708
-size 440
+fileFormatVersion: 2
+guid: ec15a7f470319407ba348eb79f6879fe
+timeCreated: 1514394163
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 115115
+  packageName: Potions Pack
+  packageVersion: 1.0
+  assetPath: Assets/GPVFX_POTIONS PACK/3D/POTIONS 3D_Materials/3d Potion B_Fill.mat
+  uploadId: 238639

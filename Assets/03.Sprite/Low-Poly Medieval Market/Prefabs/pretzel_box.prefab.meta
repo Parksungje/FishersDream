@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:50674edd922399fb2ab4fc297c2afed7b9d8476ca8f979af13eb2b0d9470ddfb
-size 363
+fileFormatVersion: 2
+guid: c13aa8e236f8e5c43bcd9dc7046042fd
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/pretzel_box.prefab
+  uploadId: 617661

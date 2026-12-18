@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:e2314ebfd10c4c97cb827ad8d1b5ec90d3c133084b89f192116846f9baa82646
-size 429
+fileFormatVersion: 2
+guid: 2186da33773d1f64aa1509ff4fd5009f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 316247
+  packageName: Low Poly Medieval Characters Lite
+  packageVersion: 1.0
+  assetPath: Assets/JC_LP_MedievalCharacters_LITE/Materials/LP_MedievalCharactersLite_MAIN.mat
+  uploadId: 746381

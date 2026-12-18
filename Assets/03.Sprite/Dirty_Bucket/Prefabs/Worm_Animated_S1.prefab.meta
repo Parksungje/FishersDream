@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:1ce041a9254f7e76c8d6f2c2f8dd23b1de8001b5c5f79292c4fb2859022408f3
-size 354
+fileFormatVersion: 2
+guid: 025cf766e2417f04bbe87b64bbde0b2d
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 252860
+  packageName: Dirty Bucket(low-poly)
+  packageVersion: 1.0
+  assetPath: Assets/Dirty_Bucket/Prefabs/Worm_Animated_S1.prefab
+  uploadId: 590928

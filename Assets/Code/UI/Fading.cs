@@ -1,3 +1,25 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:2fe30e952b61fd7d0078604d62470243c9735803967ddf152b18108a0d517583
-size 570
+using DG.Tweening;
+using UnityEngine;
+
+namespace Code.UI
+{
+    public class Fading : MonoBehaviour
+    {
+        [SerializeField] private float fadeDuration = 1.5f;
+        private CanvasGroup canvasGroup;
+
+        void Awake()
+        {
+            canvasGroup = GetComponent<CanvasGroup>();
+            if (canvasGroup == null)
+                canvasGroup = gameObject.AddComponent<CanvasGroup>();
+        }
+
+        void Start()
+        {
+            canvasGroup.alpha = 0f;
+            canvasGroup.DOFade(1f, fadeDuration);
+
+        }
+    }
+}

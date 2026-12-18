@@ -1,3 +1,12 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:a0d9866d4f411f8bba7fe919e4e7750ff5f3255567cda4af13b5112993167e6a
-size 340
+using UnityEngine;
+
+namespace GondrLib.ObjectPool.RunTime
+{
+    public interface IPoolable
+    {
+        public PoolItemSO PoolItem { get;}
+        public GameObject GameObject { get; }
+        public void SetUpPool(Pool pool); //꼭 해줄 필요는 없지만 편의상 해주면 좋다.
+        public void ResetItem();
+    }
+}

@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:3b29641c49c45e44cd5e747887e3a56b9fb9b33bd72637fbf946ad188853192f
-size 370
+fileFormatVersion: 2
+guid: 90f15e791bd7a46409914c71c35c27ea
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/round_bread_basket.prefab
+  uploadId: 617661

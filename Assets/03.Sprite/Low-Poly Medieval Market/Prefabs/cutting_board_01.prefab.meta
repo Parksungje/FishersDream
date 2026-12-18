@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:10051d319148e6b2cf79be6c57e2967cc595f8b8100af19fce5f5af80cc8b60a
-size 368
+fileFormatVersion: 2
+guid: e9264d1a1cfc29141afb5a9e98e98d36
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/cutting_board_01.prefab
+  uploadId: 617661

@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:49c5863a3ead400c12d8b70d4075ee913014e07d1e9a4b5176290021557d29e1
-size 371
+fileFormatVersion: 2
+guid: 5dec8fc8d6610fc41993a2270e013c7d
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/meat_hanger_sausage.prefab
+  uploadId: 617661

@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:6be19508795acae801d2808dcc093a7bea3794110bd6afaa2697d0e310566485
-size 378
+fileFormatVersion: 2
+guid: 7ae44cce9c551704984deac91f767c88
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/Environment/stone_fence_03.prefab
+  uploadId: 617661

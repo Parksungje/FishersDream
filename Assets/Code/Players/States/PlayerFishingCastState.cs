@@ -1,3 +1,24 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:456d70079019be689ed88a4742765df64520bafdf70011339d79945d02fb7376
-size 679
+﻿using System.Collections;
+using Code.Entities;
+using UnityEngine;
+
+namespace Code.Players.States
+{
+    public class PlayerFishingCastState : PlayerState
+    {
+        public PlayerFishingCastState(Entity entity, int animationHash) : base(entity, animationHash) { }
+
+        public override void Enter()
+        {
+            base.Enter();
+            _player.ChangeState("FISHING_CAST");
+            _player.StartCoroutine(ChangeToFishingIdleAfterDelay());
+        }
+
+        private IEnumerator ChangeToFishingIdleAfterDelay()
+        {
+            yield return new WaitForSeconds(3f);
+            _player.ChangeState("FISHING_IDLE");
+        }
+    }
+}

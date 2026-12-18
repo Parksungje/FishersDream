@@ -1,3 +1,20 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:17284ef6591d821f851b2e16c2c10d83e1502729128b98303756aba8b8692ea3
-size 423
+using UnityEngine;
+
+public class MoveCamera : MonoBehaviour
+{
+    public float moveDistance = 3f;
+    public float moveSpeed = 0.5f;
+
+    private Vector3 startPos;
+
+    void Start()
+    {
+        startPos = transform.position;
+    }
+
+    void Update()
+    {
+        float offset = Mathf.Sin(Time.time * moveSpeed) * moveDistance;
+        transform.position = startPos + new Vector3(offset, 0, 0);
+    }
+}

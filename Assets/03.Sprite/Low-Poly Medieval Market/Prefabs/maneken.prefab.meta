@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:61950874446ab22bf1cff740210c7060771d6e401d78910d274fb630f9c17dfe
-size 359
+fileFormatVersion: 2
+guid: efaab5d802eafe74d9681146cf89b7b1
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/maneken.prefab
+  uploadId: 617661

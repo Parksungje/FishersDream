@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:d8015b34c14baaa48787d3338235b0d78366e7ea06a29be001626a76f461f13f
-size 363
+fileFormatVersion: 2
+guid: 4b7f7bf8cd0125243a6a457c53fc1b90
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/loaf_basket.prefab
+  uploadId: 617661

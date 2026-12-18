@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:f83a6cf94df2d0bcd7e5ec70437c8a4f0563031910a9280ef4472c033e017777
-size 366
+fileFormatVersion: 2
+guid: 0118f73dbd62e9a48a59bb12475c9a5f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/Weapons/dagger.prefab
+  uploadId: 617661

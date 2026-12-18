@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:d02c4a87c434852fd1298563bbe945a1a6999bb0afe16cd8c89b14eb232b88b3
-size 356
+fileFormatVersion: 2
+guid: 42b20d68150a40f44ac9cd9a29123d7e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/cake.prefab
+  uploadId: 617661

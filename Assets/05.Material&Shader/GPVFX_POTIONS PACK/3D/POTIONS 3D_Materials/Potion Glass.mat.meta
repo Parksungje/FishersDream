@@ -1,3 +1,17 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:6be5e15761b71dd7b6a95ed4dccb5373cd8671f0a625e5cc142112899318b961
-size 436
+fileFormatVersion: 2
+guid: 9d2126d0d8d484781bf9fe54b03fe18b
+timeCreated: 1514393992
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 115115
+  packageName: Potions Pack
+  packageVersion: 1.0
+  assetPath: Assets/GPVFX_POTIONS PACK/3D/POTIONS 3D_Materials/Potion Glass.mat
+  uploadId: 238639

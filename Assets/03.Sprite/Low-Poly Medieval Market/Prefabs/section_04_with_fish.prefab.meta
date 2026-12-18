@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:9b7d95e6cc71ceed4e920f4582243e87547786ced70f704d34c6288a5b77b953
-size 372
+fileFormatVersion: 2
+guid: 11e3612d3f8c37144a094049eced224e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/section_04_with_fish.prefab
+  uploadId: 617661

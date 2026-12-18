@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:6f1c21739fee25f609d14a4bcf02a64ac32b13a4498c2498a5d76cb6fa25122a
-size 365
+fileFormatVersion: 2
+guid: c64b2f9a2c80825418e67c7593456e1b
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/Weapons/spear.prefab
+  uploadId: 617661

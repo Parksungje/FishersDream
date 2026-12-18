@@ -1,3 +1,43 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:b5aa6443a5e11fb6a1a24f5ceca8ca4b6fcb707052249bc2c87211ae6d059a12
-size 1321
+using GondrLib.ObjectPool.RunTime;
+using UnityEngine;
+
+namespace Code.Effects
+{
+    public class PoolingEffect : MonoBehaviour, IPoolable
+    {
+        [field: SerializeField] public PoolItemSO PoolItem { get; private set; }
+        public GameObject GameObject => gameObject;
+        
+        private Pool _myPool;
+        [SerializeField] private GameObject effectObject;
+        private IPlayableVFX _playableVFX;
+
+        public void SetUpPool(Pool pool)
+        {
+            _myPool = pool;
+            _playableVFX = effectObject.GetComponent<IPlayableVFX>();
+            Debug.Assert(_playableVFX != null, $"effect object must have IPlayableVFX component");
+        }
+
+        public void ResetItem()
+        {
+            _playableVFX.StopVFX();
+        }
+        
+        public void PlayVFX(Vector3 position, Quaternion rotation)
+        {
+            _playableVFX.PlayVFX(position, rotation);
+        }
+
+        private void OnValidate()
+        {
+            if (effectObject == null) return;
+            _playableVFX = effectObject.GetComponent<IPlayableVFX>();
+            if (_playableVFX == null)
+            {
+                effectObject = null;
+                Debug.LogError($"effect object must have IPlayableVFX component");
+            }
+        }
+    }
+}

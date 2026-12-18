@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:fb2f1cf4b36ff8cdfab6e8e85006b9e82b11803a28aae06e275a2f2a0f4c722f
-size 386
+fileFormatVersion: 2
+guid: 0982336231d4218459d2001ee76293b3
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202232
+  packageName: Fish - PolyPack
+  packageVersion: 1.0
+  assetPath: Assets/Alstra Infinite/Fish - PolyPack/Scene/ShowcaseFloor.mat
+  uploadId: 450755

@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:af8516168320df5cb32248f1b0caa6a1a0cf97d1dc17e488fa2708c66c264516
-size 378
+fileFormatVersion: 2
+guid: 6eef9e580c001db45934a1ce61d95a7b
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/Weapon_Market_with_objects.prefab
+  uploadId: 617661

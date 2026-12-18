@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:e05063faa9fce4646564f1be8981a3e263c6a06aa5e0d667f7d1b1aaf0a9ea5d
-size 435
+fileFormatVersion: 2
+guid: c5f244c73c0adf948a7d0bc7f90dd0cd
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 8574412962073106934
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 206385
+  packageName: BOKI - Low Poly Nature
+  packageVersion: 1.0
+  assetPath: Assets/BOKI/LowPolyNature/Terrain/layers/Ground_Grass_Leaves_Yellow_Layer.terrainlayer
+  uploadId: 461542

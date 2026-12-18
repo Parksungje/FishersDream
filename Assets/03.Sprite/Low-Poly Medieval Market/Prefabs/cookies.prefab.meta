@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:dcfc9cebc9a4c13fe51a20172713f21f6efb041dd5c11eef012e5971763593db
-size 359
+fileFormatVersion: 2
+guid: 6a759dcb2b687cc43b7528b5eac955bb
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/cookies.prefab
+  uploadId: 617661

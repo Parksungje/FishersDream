@@ -1,3 +1,30 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:00c40a324a294eb9ad1d4c51a86d51a1971def6df2fdc19ae5f9edfa6f22de4b
-size 859
+using UnityEngine;
+
+namespace Code.Effects
+{
+    public class PlayParticleVFX : MonoBehaviour, IPlayableVFX
+    {
+        [field:SerializeField] public string VFXName { get; private set; }
+        [SerializeField] private bool isOnPosition;
+        [SerializeField] private ParticleSystem particle;
+        
+        public void PlayVFX(Vector3 position, Quaternion rotation)
+        {
+            if(isOnPosition == false)
+                transform.SetPositionAndRotation(position, rotation);
+            
+            particle.Play(true); //트루는 안해줘도 되긴 해
+        }
+
+        public void StopVFX()
+        {
+            particle.Stop(true);
+        }
+
+        private void OnValidate()
+        {
+            if (string.IsNullOrEmpty(VFXName) == false)
+                gameObject.name = VFXName;
+        }
+    }
+}

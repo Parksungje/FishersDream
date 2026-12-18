@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:bb02c69241df4ce24dd91587ea1e371fe56865a8263a696dd8ae540dc6b2ef80
-size 368
+fileFormatVersion: 2
+guid: fd7e53b915c9049a2b130b11e0590ed3
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Readme/VanillaArtGratitude.pdf
+  uploadId: 617661

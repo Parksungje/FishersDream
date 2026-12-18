@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:b0a611b02a4eab5525f2ac01bc6c59f76fa8a8e67360282cbd35cd9e9f570ab8
-size 355
+fileFormatVersion: 2
+guid: e75203ad640d6aa4890f0c17e26e0046
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/bag.prefab
+  uploadId: 617661

@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:ac8a3c5a3c0f177b2afe96ce233283f96d3e445bbf5d6d9c8ba88bc12a9451c7
-size 382
+fileFormatVersion: 2
+guid: 38a7bdcbac06ce849976bd81b497725a
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/Armor/armor_shoulder_pad_right.prefab
+  uploadId: 617661

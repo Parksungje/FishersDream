@@ -1,3 +1,15 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:1f370a157cecfefc72aba7ae5be46b3a7a0062535f7ef96add6602693a02dc95
-size 395
+fileFormatVersion: 2
+guid: 9cd7820a1eee626488db15221720cde7
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 206385
+  packageName: BOKI - Low Poly Nature
+  packageVersion: 1.0
+  assetPath: Assets/BOKI/LowPolyNature/Animation/CameraDemoMovie_4.anim
+  uploadId: 461542

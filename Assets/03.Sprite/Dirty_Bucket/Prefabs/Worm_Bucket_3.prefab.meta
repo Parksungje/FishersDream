@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:abc9e254b764db736604c4e0c6e7b6997396f0334bcdf7d6b7e3717422ed2664
-size 351
+fileFormatVersion: 2
+guid: 863739de7b9de214d8aa33af7d680b19
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 252860
+  packageName: Dirty Bucket(low-poly)
+  packageVersion: 1.0
+  assetPath: Assets/Dirty_Bucket/Prefabs/Worm_Bucket_3.prefab
+  uploadId: 590928

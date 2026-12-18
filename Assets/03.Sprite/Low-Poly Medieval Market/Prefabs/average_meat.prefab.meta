@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:f9f4891a5b8c9ec568cc961939572474b98765211c639ecf9e91a4ba465e8494
-size 364
+fileFormatVersion: 2
+guid: 4cedc6c28e53aff4a9d89702ea90f979
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/average_meat.prefab
+  uploadId: 617661

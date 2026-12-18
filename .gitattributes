@@ -1,1 +1,24 @@
 Assets/** filter=lfs diff=lfs merge=lfs -text
+*.meta !filter !diff !merge text eol=lf
+*.cs !filter !diff !merge text eol=lf
+*.prefab !filter !diff !merge text eol=lf
+*.mat !filter !diff !merge text eol=lf
+*.asset !filter !diff !merge text eol=lf
+*.anim !filter !diff !merge text eol=lf
+*.shader !filter !diff !merge text eol=lf
+*.unity !filter !diff !merge text eol=lf
+*.terrainlayer !filter !diff !merge text eol=lf
+*.controller !filter !diff !merge text eol=lf
+*.shadergraph !filter !diff !merge text eol=lf
+*.shadersubgraph !filter !diff !merge text eol=lf
+*.txt !filter !diff !merge text eol=lf
+*.cginc !filter !diff !merge text eol=lf
+*.hlsl !filter !diff !merge text eol=lf
+*.lighting !filter !diff !merge text eol=lf
+*.XML !filter !diff !merge text eol=lf
+*.renderTexture !filter !diff !merge text eol=lf
+*.mixer !filter !diff !merge text eol=lf
+*.json !filter !diff !merge text eol=lf
+*.inputactions !filter !diff !merge text eol=lf
+*.html !filter !diff !merge text eol=lf
+Assets/**/Terrain/data/** filter=lfs diff=lfs merge=lfs -text

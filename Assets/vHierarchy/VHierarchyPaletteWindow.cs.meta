@@ -1,3 +1,11 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:617a2a0d1b37c7f3718890e7cec09b9a0f839e7383010d07f38d8e613ea1c6ba
-size 243
+fileFormatVersion: 2
+guid: 8ae240588f29744208e627125db9c9e4
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:899670276531a633da0643174803c9ee06cbc580d8c48bd0542f465405300243
-size 363
+fileFormatVersion: 2
+guid: 7c6a89aa75c99bc4cbf5e6213b60b6ed
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/bag_of_gold.prefab
+  uploadId: 617661

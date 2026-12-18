@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:4ebe36f57b52a431f6d81900b6734e43f86308b3396617aeb01f03018a5d8580
-size 356
+fileFormatVersion: 2
+guid: de500f6b90f89bc4c87a6585b2dea01a
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 202232
+  packageName: Fish - PolyPack
+  packageVersion: 1.0
+  assetPath: Assets/Alstra Infinite/Fish - PolyPack/Prefabs/FishV3.prefab
+  uploadId: 450755

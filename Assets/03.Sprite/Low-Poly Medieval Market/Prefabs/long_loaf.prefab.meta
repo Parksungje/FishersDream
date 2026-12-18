@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:5fdf41447fcd38cfc99f40420b148121ea453e4db7597abbe860a4b41d199483
-size 361
+fileFormatVersion: 2
+guid: 2befa64bbbc90b74ea420e65a1e92b49
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/long_loaf.prefab
+  uploadId: 617661

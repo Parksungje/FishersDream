@@ -1,3 +1,28 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:a00bbface1d61932048acad89284d6a40ae97291e3a4a640e622a36691a0fa41
-size 740
+using Code.Entities;
+using UnityEngine;
+
+namespace Code.Players.States
+{
+    public class PlayerIdleState : PlayerState
+    {
+        public PlayerIdleState(Entity entity, int animationHash) : base(entity, animationHash) { }
+
+        public override void Enter()
+        {
+            base.Enter();
+            Movement.SetMovementDirection(Vector2.zero);
+        }
+
+        public override void Update()
+        {
+            base.Update();
+            Vector2 movementKey = _player.PlayerInput.MovementKey;
+            Movement.SetMovementDirection(movementKey);
+
+            if (movementKey.magnitude > _inputThreshold)
+            {
+                _player.ChangeState("MOVE");
+            }
+        }
+    }
+}

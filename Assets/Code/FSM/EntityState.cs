@@ -1,3 +1,38 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:f4d8c20be366c07293d55aa579a4e5c09ab91b26f16e7b2a472a09c40a29e893
-size 1185
+using Code.Entities;
+
+namespace Code.FSM
+{
+    public abstract class EntityState
+    {
+        protected Entity _entity;
+        protected int _animationHash;
+        protected EntityAnimator _entityAnimator;
+        protected EntityAnimatorTrigger _animatorTrigger;
+        protected bool _isTriggerCall;
+
+        protected EntityState(Entity entity, int animationHash)
+        {
+            _entity = entity;
+            _animationHash = animationHash;
+            _entityAnimator = entity.GetCompo<EntityAnimator>();
+            _animatorTrigger = entity.GetCompo<EntityAnimatorTrigger>();
+        }
+
+        public virtual void Enter()
+        {
+            _entityAnimator.SetParam(_animationHash, true);
+            _isTriggerCall = false;
+            _animatorTrigger.OnAnimationEndTrigger += AnimationEndTrigger;
+        }
+
+        public virtual void Update(){ }
+
+        public virtual void Exit()
+        {
+            _animatorTrigger.OnAnimationEndTrigger -= AnimationEndTrigger;
+            _entityAnimator.SetParam(_animationHash, false);
+        }
+
+        public virtual void AnimationEndTrigger() => _isTriggerCall = true;
+    }
+}

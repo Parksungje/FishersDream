@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:2c6f16771da2954ca827e212e96ae272ac4a91de6cd9a32c2a7495d86844e516
-size 363
+fileFormatVersion: 2
+guid: f141b8e0322c18647b656ad60a086898
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 262473
+  packageName: Low-Poly Medieval Market
+  packageVersion: 1.1
+  assetPath: Assets/Low-Poly Medieval Market/Prefabs/fishing_rod.prefab
+  uploadId: 617661

@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:9cba91597daa840c0cead8595aa6077e37e713a97a8aa767d1c41a58672858e6
-size 376
+fileFormatVersion: 2
+guid: 226861127b186134ca18b8bd776b5102
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 258476
+  packageName: Low Poly Animals 3D assets
+  packageVersion: 1.0
+  assetPath: Assets/Backrock Studios/LowPoly-Animals/Prefabs/Shark/Shark_v3.prefab
+  uploadId: 612032
