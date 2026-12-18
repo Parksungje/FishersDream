@@ -7,27 +7,21 @@ namespace Code.Players
 {
     public class Player : Entity, IDependencyProvider
     {
-        
+        private const int PlayerLayer = 3;
+        private const int WaterLayer = 4;
+
         [Header("Player Setting")]
         [SerializeField] private string debugCurrentState;
         [field: SerializeField] public PlayerInputSO PlayerInput { get; private set; }
         [SerializeField] private StateDataSO[] states;
-        [SerializeField] private EntityAnimator _entityAnimator;
-        [SerializeField] private EntityAnimatorTrigger _animatorTrigger;
-        
-        public string CurrentStateName => _stateMachine.CurrentStateName;
-        public EntityStateMachine StateMachine => _stateMachine;
-        
-        [Header("Layer Setting")]
-        [SerializeField] private LayerMask waterLayerMask;
-        
-        
+
         [Header("Equipment")]
         public Equipment Equipment;
-        
+
         private EntityStateMachine _stateMachine;
-        
-        private UnityEngine.Camera _camera;
+
+        public string CurrentStateName => _stateMachine.CurrentStateName;
+        public EntityStateMachine StateMachine => _stateMachine;
 
         [Provide]
         public Player ProvidePlayer() => this;
@@ -36,13 +30,12 @@ namespace Code.Players
         {
             base.Awake();
             _stateMachine = new EntityStateMachine(this, states);
-            ChangeState("IDLE");
+            ChangeState(States.PlayerStateNames.Idle);
         }
 
         protected override void Start()
         {
-            _stateMachine.ChangeState("IDLE");
-            Physics.IgnoreLayerCollision(3, 4, true);
+            Physics.IgnoreLayerCollision(PlayerLayer, WaterLayer, true);
         }
 
         private void Update()

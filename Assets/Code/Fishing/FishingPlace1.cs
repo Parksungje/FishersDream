@@ -1,28 +1,27 @@
-using System;
 using System.Collections;
 using Code.Core;
-using Code.ETC;
 using Code.UI;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using UnityEngine.Serialization;
 
 namespace Code.Fishing
 {
     public class FishingPlace1 : MonoBehaviour
     {
-       [SerializeField] private UIManager uiManager;
+        private const float TravelDelay = 1.5f;
 
-       private void OnTriggerEnter(Collider col)
+        [SerializeField] private UIManager uiManager;
+
+        private void OnTriggerEnter(Collider other)
         {
             uiManager.ShowChatUI("낚시터로 이동중...");
-            StartCoroutine(WaitForFade());
+            StartCoroutine(LoadAfterDelay());
         }
 
-        private IEnumerator WaitForFade()
+        private IEnumerator LoadAfterDelay()
         {
-            yield return new WaitForSeconds(1.5f);
-            SceneManager.LoadScene("FishingPlaceScene1");
+            yield return new WaitForSeconds(TravelDelay);
+            SceneManager.LoadScene(SceneNames.FishingPlace);
         }
     }
 }

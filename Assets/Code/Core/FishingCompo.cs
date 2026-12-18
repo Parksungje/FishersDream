@@ -1,4 +1,4 @@
-﻿using UnityEngine;
+using UnityEngine;
 
 namespace Code.Core
 {
@@ -9,4 +9,4 @@ namespace Code.Core
             DontDestroyOnLoad(gameObject);
         }
     }
-}   
+}

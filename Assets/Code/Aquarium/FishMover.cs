@@ -1,52 +1,65 @@
 using System.Collections;
 using UnityEngine;
+
 namespace Code.Aquarium
 {
     public class FishMover : MonoBehaviour
     {
-        public Vector3 moveAreaMin = new Vector3(-5, 0, -5);
-        public Vector3 moveAreaMax = new Vector3(5, 3, 5);
-        public float moveSpeed = 1.5f;
-        public float waitTime = 2f;
+        private const float ArriveDistance = 0.1f;
+        private const float TurnSpeed = 2f;
+        private const float MinDirectionSqr = 0.001f;
+        private static readonly Quaternion ModelForwardOffset = Quaternion.Euler(0, 90, 0);
+
+        [SerializeField] private Vector3 moveAreaMin = new(-5, 0, -5);
+        [SerializeField] private Vector3 moveAreaMax = new(5, 3, 5);
+        [SerializeField] private float moveSpeed = 1.5f;
+        [SerializeField] private float waitTime = 2f;
 
         private void Start()
         {
-            StartCoroutine(MoveToRandomPosition());
+            StartCoroutine(Wander());
         }
 
-        IEnumerator MoveToRandomPosition()
+        private IEnumerator Wander()
         {
             while (true)
             {
-                Vector3 target = new Vector3(
-                    Random.Range(moveAreaMin.x, moveAreaMax.x),
-                    Random.Range(moveAreaMin.y, moveAreaMax.y),
-                    Random.Range(moveAreaMin.z, moveAreaMax.z)
-                );
+                Vector3 target = RandomPointInArea();
+                SnapFacing(target);
 
-                Vector3 direction = (target - transform.position).normalized;
-                if (direction.sqrMagnitude > 0.001f)
+                while (Vector3.Distance(transform.position, target) > ArriveDistance)
                 {
-                    transform.rotation = Quaternion.LookRotation(direction) * Quaternion.Euler(0, 90, 0);
-                }
-
-                while (Vector3.Distance(transform.position, target) > 0.1f)
-                {
-                    Vector3 moveDir = (target - transform.position).normalized;
-                    if (moveDir.sqrMagnitude > 0.001f)
-                    {
-                        transform.rotation = Quaternion.Slerp(
-                            transform.rotation,
-                            Quaternion.LookRotation(moveDir) * Quaternion.Euler(0, 90, 0),
-                            Time.deltaTime * 2f
-                        );
-                    }
+                    TurnToward(target);
                     transform.position = Vector3.MoveTowards(transform.position, target, moveSpeed * Time.deltaTime);
                     yield return null;
                 }
 
                 yield return new WaitForSeconds(waitTime);
             }
+        }
+
+        private Vector3 RandomPointInArea()
+        {
+            return new Vector3(
+                Random.Range(moveAreaMin.x, moveAreaMax.x),
+                Random.Range(moveAreaMin.y, moveAreaMax.y),
+                Random.Range(moveAreaMin.z, moveAreaMax.z));
+        }
+
+        private void SnapFacing(Vector3 target)
+        {
+            Vector3 direction = (target - transform.position).normalized;
+            if (direction.sqrMagnitude > MinDirectionSqr)
+                transform.rotation = Quaternion.LookRotation(direction) * ModelForwardOffset;
+        }
+
+        private void TurnToward(Vector3 target)
+        {
+            Vector3 direction = (target - transform.position).normalized;
+            if (direction.sqrMagnitude <= MinDirectionSqr) return;
+
+            Quaternion desired = Quaternion.LookRotation(direction) * ModelForwardOffset;
+            transform.rotation = Quaternion.Slerp(transform.rotation, desired, Time.deltaTime * TurnSpeed);
         }
     }
 }

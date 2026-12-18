@@ -1,41 +1,35 @@
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 namespace Code.UI
 {
     public class UIManager : MonoBehaviour
     {
-        [SerializeField] private float showTime = 3.0f;
-        private ChatUI chatUI;
-        private float time = 0.0f;
-        private bool isShow = false;
+        [SerializeField] private float showTime = 3f;
+
+        private ChatUI _chatUI;
+        private float _shownAt;
+        private bool _isShowing;
+
         private void Awake()
         {
-            chatUI = GetComponentInChildren<ChatUI>();
+            _chatUI = GetComponentInChildren<ChatUI>();
         }
 
-        
         private void Update()
         {
-            if(isShow && Time.time > time + showTime )
-            {
-                chatUI.Hide();
-                isShow = false;
-            }
+            if (!_isShowing || Time.time <= _shownAt + showTime) return;
+            _chatUI.Hide();
+            _isShowing = false;
         }
-        
-        public void ShowChatUI(string MainText)
+
+        public void ShowChatUI(string text)
         {
-            if (!isShow)
-            {
-                chatUI.Show();
-            }
-            isShow = true;  
-            time = Time.time;
-            chatUI.PlayText(MainText);
+            if (!_isShowing)
+                _chatUI.Show();
+
+            _isShowing = true;
+            _shownAt = Time.time;
+            _chatUI.PlayText(text);
         }
-        
-
-
     }
 }

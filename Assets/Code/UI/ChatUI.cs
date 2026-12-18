@@ -1,45 +1,47 @@
-﻿using System.Collections;
+using System.Collections;
 using DG.Tweening;
+using KoreanTyper;
 using TMPro;
 using UnityEngine;
-using KoreanTyper;
-namespace Code
+
+namespace Code.UI
 {
     public class ChatUI : MonoBehaviour
     {
+        private const float TypingInterval = 0.03f;
+        private const float HiddenY = -450f;
+        private const float ShownY = -50f;
+        private const float SlideDuration = 0.5f;
+
         [SerializeField] private TextMeshProUGUI mainText;
-        private string mainstring;
-        private RectTransform rectTransform;
+
+        private RectTransform _rectTransform;
 
         private void Awake()
         {
-            rectTransform = GetComponent<RectTransform>();
-        }
-    
-        public void PlayText(string mainText)
-        {
-            if (this == null || !gameObject.activeInHierarchy) return;
-            StopAllCoroutines();
-            this.mainstring = mainText;
-            StartCoroutine(TypingCoroutine(mainstring));
-        }
-        public IEnumerator TypingCoroutine(string str) {
-            mainText.SetText(string.Empty);
-            int strTypingLength = str.GetTypingLength();        
-            for(int  i = 0 ; i <= strTypingLength ; i ++ ) {    
-                mainText.SetText(str.Typing(i));                   
-                yield return new WaitForSeconds(0.03f);          
-            }
+            _rectTransform = GetComponent<RectTransform>();
         }
 
-        public void Hide()
+        public void PlayText(string text)
         {
-            rectTransform.DOLocalMoveY(-450, 0.5f);
+            if (!gameObject.activeInHierarchy) return;
+            StopAllCoroutines();
+            StartCoroutine(TypingCoroutine(text));
         }
-        public void Show()
+
+        public void Show() => _rectTransform.DOLocalMoveY(ShownY, SlideDuration);
+
+        public void Hide() => _rectTransform.DOLocalMoveY(HiddenY, SlideDuration);
+
+        private IEnumerator TypingCoroutine(string text)
         {
-            rectTransform.DOLocalMoveY(-50, 0.5f);
+            mainText.SetText(string.Empty);
+            int length = text.GetTypingLength();
+            for (int i = 0; i <= length; i++)
+            {
+                mainText.SetText(text.Typing(i));
+                yield return new WaitForSeconds(TypingInterval);
+            }
         }
     }
-    
 }

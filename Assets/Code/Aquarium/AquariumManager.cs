@@ -1,68 +1,59 @@
-﻿// Assets/Code/Aquarium/AquariumManager.cs
-using UnityEngine;
 using System.Collections.Generic;
 using Code.Fishing;
-using Code.Fishing.Fish;
+using UnityEngine;
 
 namespace Code.Aquarium
 {
     public class AquariumManager : MonoBehaviour
     {
+        private static readonly Vector3 SpawnMin = new(-17f, 2f, -1f);
+        private static readonly Vector3 SpawnMax = new(17f, 8f, 17f);
+
         [SerializeField] private Transform aquariumRoot;
-        private List<GameObject> spawnedFish = new List<GameObject>();
+
+        private readonly List<GameObject> _spawnedFish = new();
+
+        private static CatchLog Catches => FishingController.Instance != null ? FishingController.Instance.Catches : null;
 
         private void Start()
         {
-            var fishingController = FishingController.Instance;
-            var fishList = fishingController != null ? fishingController.caughtFishList : null;
+            if (Catches == null) return;
 
-            if (fishList == null)
-                fishList = new List<FishDataSO>();
-
-            foreach (var fishData in fishList)
+            foreach (var fish in Catches.Caught)
             {
-                if (fishData != null && fishData.fishPrefab != null)
-                {
-                    var fishObj = Instantiate(
-                        fishData.fishPrefab,
-                        GetRandomPosition(),
-                        Quaternion.identity,
-                        aquariumRoot
-                    );
-                    if (fishObj.GetComponent<FishMover>() == null)
-                        fishObj.AddComponent<FishMover>();
-
-                    var collider = fishObj.GetComponent<Collider>();
-                    if (collider == null)
-                        collider = fishObj.AddComponent<BoxCollider>();
-
-                    spawnedFish.Add(fishObj);
-                }
+                if (fish == null || fish.fishPrefab == null) continue;
+                _spawnedFish.Add(Spawn(fish.fishPrefab));
             }
-        }
-
-        private Vector3 GetRandomPosition()
-        {
-            return new Vector3(
-                Random.Range(-17f, 17f),
-                Random.Range(2f, 8f),
-                Random.Range(17f, -1f)
-            );
         }
 
         public void DeleteLastFish()
         {
-            var fishList = FishingController.Instance.caughtFishList;
-            if (fishList == null || fishList.Count == 0 || spawnedFish.Count == 0)
-                return;
+            var catches = Catches;
+            if (catches == null || catches.Caught.Count == 0 || _spawnedFish.Count == 0) return;
 
-            var lastFishData = fishList[fishList.Count - 1];
-            var lastFishObj = spawnedFish[spawnedFish.Count - 1];
+            catches.Remove(catches.Caught[^1]);
+            Destroy(_spawnedFish[^1]);
+            _spawnedFish.RemoveAt(_spawnedFish.Count - 1);
+        }
 
-            FishingController.Instance.RemoveCaughtFish(lastFishData);
-            Destroy(lastFishObj);
+        private GameObject Spawn(GameObject prefab)
+        {
+            var instance = Instantiate(prefab, RandomPosition(), Quaternion.identity, aquariumRoot);
 
-            spawnedFish.RemoveAt(spawnedFish.Count - 1);
+            if (!instance.TryGetComponent<FishMover>(out _))
+                instance.AddComponent<FishMover>();
+            if (!instance.TryGetComponent<Collider>(out _))
+                instance.AddComponent<BoxCollider>();
+
+            return instance;
+        }
+
+        private static Vector3 RandomPosition()
+        {
+            return new Vector3(
+                Random.Range(SpawnMin.x, SpawnMax.x),
+                Random.Range(SpawnMin.y, SpawnMax.y),
+                Random.Range(SpawnMin.z, SpawnMax.z));
         }
     }
 }

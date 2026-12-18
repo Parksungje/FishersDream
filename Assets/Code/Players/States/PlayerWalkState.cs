@@ -1,6 +1,4 @@
-﻿// PlayerWalkState.cs
 using Code.Entities;
-using UnityEngine;
 
 namespace Code.Players.States
 {
@@ -8,25 +6,15 @@ namespace Code.Players.States
     {
         public PlayerWalkState(Entity entity, int animationHash) : base(entity, animationHash) { }
 
-        public override void Enter()
-        {
-            base.Enter();
-        }
-
         public override void Update()
         {
             base.Update();
-            Vector2 movementKey = _player.PlayerInput.MovementKey;
-            Movement.SetMovementDirection(movementKey);
+            var input = ApplyMovementInput();
 
             if (_player.PlayerInput.RunPressed)
-            {
-                _player.ChangeState("MOVE");
-                return;
-            }
-
-            if (movementKey.magnitude < _inputThreshold)
-                _player.ChangeState("IDLE");
+                _player.ChangeState(PlayerStateNames.Move);
+            else if (!HasMovementInput(input))
+                _player.ChangeState(PlayerStateNames.Idle);
         }
     }
 }

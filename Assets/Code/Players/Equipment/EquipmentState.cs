@@ -1,4 +1,4 @@
-﻿namespace Code.Players.States
+namespace Code.Players
 {
     public enum EquipmentState
     {

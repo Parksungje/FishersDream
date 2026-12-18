@@ -16,13 +16,8 @@ namespace Code.Players.States
         public override void Update()
         {
             base.Update();
-            Vector2 movementKey = _player.PlayerInput.MovementKey;
-            Movement.SetMovementDirection(movementKey);
-
-            if (movementKey.magnitude > _inputThreshold)
-            {
-                _player.ChangeState("MOVE");
-            }
+            if (HasMovementInput(ApplyMovementInput()))
+                _player.ChangeState(PlayerStateNames.Move);
         }
     }
 }
